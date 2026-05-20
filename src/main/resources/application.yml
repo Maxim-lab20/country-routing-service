@@ -1,0 +1,16 @@
+country:
+  data:
+    url: https://raw.githubusercontent.com/mledoze/countries/master/countries.json
+    cache-ttl: 3600000
+
+spring:
+  application:
+    name: country-routing-service
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.country.routing: INFO
+    org.springframework.web: INFO
